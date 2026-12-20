@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+data/
+/predictions/
+weights/
+*.pt
+*.json
+*.csv
+!behavior/tests.csv
+!pareto/variants.csv
+answer.csv
+!behavior/predictions/*.json
